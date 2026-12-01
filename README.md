@@ -1,12 +1,11 @@
-# bedre-dental-clinic-Pusad
 # 🦷 Bedre Dental Clinic, Pusad
 **Specialist Orthodontics & Advanced Endodontics Center** *(Formerly Smile Dental Clinic)*
 
-[![Live Portal](https://img.shields.io/badge/Live_Portal-bedredentalclinic.pusad.workers.dev-0077B6?style=for-the-badge)](https://bedredentalclinic.pusad.workers.dev/)
+[![Live Website](https://img.shields.io/badge/Live_Website-bedredentalclinicpusad.pages.dev-0077B6?style=for-the-badge&logo=cloudflarepages)](https://bedredentalclinicpusad.pages.dev/)
 [![YouTube](https://img.shields.io/badge/YouTube-@bedredentalclinicpusad4452-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@bedredentalclinicpusad4452)
 [![Open Daily](https://img.shields.io/badge/Hours-10:00_AM_%E2%80%93_8:00_PM_(7_Days)-2E7D32?style=for-the-badge)](#contact--clinic-hours)
 
-Welcome to the official GitHub repository for **Bedre Dental Clinic**, a specialist dental and orthodontic care center in Pusad, Maharashtra. Combining digital cephalometric diagnostics with modern rotary endodontics, the clinic provides evidence-based, specialist-led dental care.
+Welcome to the official GitHub repository for **Bedre Dental Clinic**, a specialist dental and orthodontic care center in Pusad, Maharashtra. Combining digital cephalometric diagnostics with modern rotary endodontics, the clinic delivers evidence-based, specialist-led dental care.
 
 ---
 
@@ -40,13 +39,13 @@ Welcome to the official GitHub repository for **Bedre Dental Clinic**, a special
 * **Mobile / WhatsApp:** `+91 9403333982` / `+91 9325810623`
 * **Landline:** `(07233) 469750`
 * **Email:** `bedredentalclinicpusad@gmail.com`
-* **Website:** [bedredentalclinic.pusad.workers.dev](https://bedredentalclinic.pusad.workers.dev/)
+* **Website:** [bedredentalclinicpusad.pages.dev](https://bedredentalclinicpusad.pages.dev/)
 
 ---
 
-## 🛠️ Repository Overview
+## 🛠️ Repository & Deployment Overview
 
-This repository hosts the source files, bilingual (English / Marathi) patient education workflows, and static deployment assets for the Bedre Dental Clinic web portal.
+This repository hosts the static frontend, bilingual (English / Marathi) patient education workflows, and Cloudflare Pages deployment assets for the Bedre Dental Clinic web portal.
 
 ```text
 ├── index.html          # Main landing page & clinical pathways
